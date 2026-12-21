@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-tide="out">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="a few things i've made">
+    <meta name="theme-color" content="#ff7a1f">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:description" content="a few things i've made">
+    <meta property="og:image" content="https://error.tuxcord.net/pfp.png">
+    <meta property="og:title" content="projects · ErrorNoInternet">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://error.tuxcord.net/projects.html">
+    <title>projects · ErrorNoInternet</title>
+    <link rel="icon" href="favicon.png">
+    <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="modulepreload" href="scripts/ferris.js">
+    <link rel="modulepreload" href="scripts/haptics.js">
+    <link rel="modulepreload" href="scripts/packets.js">
+    <link rel="modulepreload" href="scripts/patches.js">
+    <link rel="modulepreload" href="scripts/tank.js">
+    <link rel="modulepreload" href="scripts/wordmark.js">
+    <script src="scripts/theme.js"></script>
+    <script type="module" blocking="render" src="scripts/main.js"></script>
+  </head>
+  <body>
+    <div class="tank" aria-hidden="true"><canvas></canvas></div>
+    <div class="hosts" aria-hidden="true"></div>
+
+    <header>
+      <p class="wordmark">ErrorNoInternet</p>
+      <nav>
+        <a href="./">~</a>
+        <a href="projects.html" aria-current="page">~/projects</a>
+        <label class="toggle theme">
+          <input type="checkbox" switch aria-label="light theme">
+          <span aria-hidden="true"></span>
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <p>a few things i've made (rest is on <a href="https://github.com/ErrorNoInternet?tab=repositories">github</a>)</p>
+
+      <ul class="projects">
+        <li>
+          <a href="https://github.com/ErrorNoInternet/asmfetch">asmfetch</a> <small>assembly</small>
+          <p>a fetch tool in x86-64 assembly without any dependencies. runs in under 150 microseconds.</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/overmask">overmask</a> <small>rust</small>
+          <p>put a writeable overlay on top of read-only files and disks.</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/icmpong">icmpong</a> <small>rust</small>
+          <p>multiplayer pong in your terminal, played entirely over ICMPv6 pings.</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/ErrorNoWatcher">ErrorNoWatcher</a> <small>rust</small>
+          <p>a minecraft bot scriptable with lua w/ pathfinding, http, and matrix.</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/openheimer">openheimer</a> <small>go</small>
+          <p>scan the entire ipv4 address space for minecraft servers!</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/libwritededuper">libwritededuper</a> <small>c</small>
+          <p>in-band file deduplication through LD_PRELOAD, for any filesystem with reflinks.</p>
+        </li>
+        <li>
+          <a href="https://github.com/ErrorNoInternet/mkfs.ext2">mkfs.ext2</a> <small>go</small>
+          <p>a pure golang implementation of mkfs.ext2.</p>
+        </li>
+      </ul>
+
+      <h2>patches elsewhere</h2>
+      <p class="row">
+        <a href="https://github.com/hyprwm/Hyprland/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">Hyprland</a>
+        <a href="https://github.com/NixOS/nixpkgs/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">nixpkgs</a>
+        <a href="https://github.com/openzfs/zfs/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">OpenZFS</a>
+        <a href="https://github.com/SunshineStream/Sunshine/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">Sunshine</a>
+        <a href="https://github.com/wezterm/wezterm/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">WezTerm</a>
+        <a href="https://github.com/koverstreet/bcachefs-tools/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">bcachefs-tools</a>
+        <a href="https://github.com/fastfetch-cli/fastfetch/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">fastfetch</a>
+        <a href="https://github.com/Alexays/Waybar/pulls?q=is%3Apr+is%3Amerged+author%3AErrorNoInternet">Waybar</a>
+      </p>
+    </main>
+
+    <footer>
+      <span class="packets"></span>
+      <label class="toggle effects">
+        <input type="checkbox" switch aria-label="effects">
+        <span aria-hidden="true"></span>
+      </label>
+    </footer>
+  </body>
+</html>

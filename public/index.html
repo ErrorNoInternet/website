@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-tide="in">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="i am a human, and i make stuff">
+    <meta name="theme-color" content="#ff7a1f">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:description" content="i am a human, and i make stuff">
+    <meta property="og:image" content="https://error.tuxcord.net/pfp.png">
+    <meta property="og:title" content="ErrorNoInternet">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://error.tuxcord.net/">
+    <title>ErrorNoInternet</title>
+    <link rel="icon" href="favicon.png">
+    <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/departure-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="modulepreload" href="scripts/ferris.js">
+    <link rel="modulepreload" href="scripts/haptics.js">
+    <link rel="modulepreload" href="scripts/packets.js">
+    <link rel="modulepreload" href="scripts/patches.js">
+    <link rel="modulepreload" href="scripts/tank.js">
+    <link rel="modulepreload" href="scripts/wordmark.js">
+    <script src="scripts/theme.js"></script>
+    <script type="module" blocking="render" src="scripts/main.js"></script>
+  </head>
+  <body>
+    <div class="tank" aria-hidden="true"><canvas></canvas></div>
+    <div class="hosts" aria-hidden="true"></div>
+
+    <header>
+      <h1 class="wordmark">ErrorNoInternet</h1>
+      <nav>
+        <a href="./" aria-current="page">~</a>
+        <a href="projects.html">~/projects</a>
+        <label class="toggle theme">
+          <input type="checkbox" switch aria-label="light theme">
+          <span aria-hidden="true"></span>
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <p>hi, i'm ryan. i am a human, and i make stuff.</p>
+      <p>
+        i love working with low level things: filesystems, kernels, compression, and the
+        occasional x86 assembly program
+      </p>
+      <p>
+        i mainly write rust, zig, c, go, python, and nix. i've been using linux since 2018, and all of my
+        machines currently run <a href="https://github.com/ErrorNoInternet/configuration.nix">nixos</a>.
+        i also maintain a collection of <a href="https://github.com/ErrorNoInternet/rpm-packages">fedora packages</a>.
+      </p>
+
+      <h2>contact</h2>
+      <dl>
+        <dt>email</dt>
+        <dd><span class="email" data-user="errornointernet" data-host="envs.net">errornointernet at envs dot net</span></dd>
+        <dt>matrix</dt>
+        <dd><a href="https://matrix.to/#/@errornointernet:envs.net">@errornointernet:envs.net</a></dd>
+        <dt>discord</dt>
+        <dd>@errornointernet</dd>
+        <dt>irc</dt>
+        <dd>ErrorNoInternet on libera &amp; oftc</dd>
+        <dt>github</dt>
+        <dd><a href="https://github.com/ErrorNoInternet">ErrorNoInternet</a></dd>
+        <dt>gpg</dt>
+        <dd><a href="https://keys.openpgp.org/vks/v1/by-fingerprint/F815744C5BF5F8DF7F047C472486BFB7B1E6A4A3">2486 BFB7 B1E6 A4A3</a></dd>
+      </dl>
+
+      <h2>donate</h2>
+      <p class="row">
+        <a href="https://ko-fi.com/errornointernet">ko-fi</a>
+        <button data-copy="83yvh1FLJPs553MpmS7KiVdfkCqxZcBCieWPxyRtkirEDjJdufVyw4t5iN3ZTY3KrCFRaDvbtZ3bhjEYFCZTrYmEPsWJwCG">copy monero</button>
+        <button data-copy="DEerNph3oTdXDC8AjVzQSaWiLPAxenQW7t">copy dogecoin</button>
+      </p>
+    </main>
+
+    <footer>
+      <span class="packets"></span>
+      <label class="toggle effects">
+        <input type="checkbox" switch aria-label="effects">
+        <span aria-hidden="true"></span>
+      </label>
+    </footer>
+  </body>
+</html>
