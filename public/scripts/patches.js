@@ -1,5 +1,6 @@
 export const patches = [
   "SunshineStream/Sunshine#6241",
+  "plttn/tide#129",
   "SoClear/OneUIX#174",
   "SoClear/OneUIX#173",
   "hyprwm/Hyprland#14897",
